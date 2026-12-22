@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 apoorvachandarp
+// SPDX-License-Identifier: GPL-3.0-only
+
 import SwiftUI
 
 struct AboutView: View {
@@ -110,6 +113,11 @@ struct AboutView: View {
                         .font(.caption).foregroundStyle(.ink72)
                         .fixedSize(horizontal: false, vertical: true)
                         .padding(.top, 16).padding(.horizontal, 4)
+
+                    Text("Copyright © 2026 apoorvachandarp. Hush is free software under the [GNU GPL, version 3](https://www.gnu.org/licenses/gpl-3.0.html). You may share and change it under those terms. It comes with no warranty. [Source code](https://github.com/apoorvachandarp/Hush)")
+                        .font(.caption).foregroundStyle(.ink72)
+                        .fixedSize(horizontal: false, vertical: true)
+                        .padding(.top, 8).padding(.horizontal, 4)
                 }
                 .padding(.horizontal, 24)
                 .padding(.bottom, 110)

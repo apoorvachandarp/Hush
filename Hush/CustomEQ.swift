@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 apoorvachandarp
+// SPDX-License-Identifier: GPL-3.0-only
+
 import SwiftUI
 
 /// A user-made equalizer curve: 9 bands (62 Hz–16 kHz), each −10…+10.

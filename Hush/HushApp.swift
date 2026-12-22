@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 apoorvachandarp
+// SPDX-License-Identifier: GPL-3.0-only
+
 import SwiftUI
 
 @main
